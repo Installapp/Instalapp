@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="402" viewBox="0 0 800 804" fill="none" role="img" aria-labelledby="stats-title stats-desc">
 <title id="stats-title">Farzad Qavidel — GitHub overview</title>
-<desc id="stats-desc">5,646 GitHub contributions from 2025-12-30 through 2026-12-29; 0 stars, 1 public repositories, 2 followers, 5 following. Top language by bytes in owned, non-fork public repositories: Not available, —. Contributions include more than commits. Each bar represents up to seven days.</desc>
+<desc id="stats-desc">5,657 GitHub contributions from 2025-12-31 through 2026-12-30; 0 stars, 1 public repositories, 2 followers, 5 following. Top language by bytes in owned, non-fork public repositories: Not available, —. Contributions include more than commits. Each bar represents up to seven days.</desc>
 <defs><linearGradient id="stats-bg" x1="0" y1="0" x2="800" y2="804" gradientUnits="userSpaceOnUse"><stop stop-color="#101b27"/><stop offset=".48" stop-color="#0c131e"/><stop offset="1" stop-color="#101421"/></linearGradient>
 <linearGradient id="stats-border" x1="0" y1="0" x2="800" y2="804" gradientUnits="userSpaceOnUse"><stop stop-color="#405967"/><stop offset=".4" stop-color="#26374b"/><stop offset="1" stop-color="#30344b"/></linearGradient>
 <linearGradient id="stats-bars" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a7f3da"/><stop offset="1" stop-color="#54acac"/></linearGradient>
@@ -21,63 +21,63 @@
 <rect x="32" y="216" width="736" height="224" rx="18" fill="#101d29" stroke="#283b4b"/>
 <text x="56" y="252" font-family="ui-monospace, DejaVu Sans Mono, Consolas, monospace" font-size="15" font-weight="500" fill="#9fbdc5" letter-spacing="1.8">CONTRIBUTIONS</text>
 <text x="744" y="252" font-family="ui-monospace, DejaVu Sans Mono, Consolas, monospace" font-size="13" font-weight="400" fill="#83adad" text-anchor="end" letter-spacing="1">LAST 365 DAYS</text>
-<text x="52" y="344" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="78" font-weight="600" fill="#e1fff3" letter-spacing="-3">5,646</text>
+<text x="52" y="344" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="78" font-weight="600" fill="#e1fff3" letter-spacing="-3">5,657</text>
 <text x="56" y="376" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="400" fill="#a1b3c8" >A year of building.</text>
-<text x="56" y="413" font-family="ui-monospace, DejaVu Sans Mono, Consolas, monospace" font-size="12" font-weight="400" fill="#8498ae" >30 DEC 2025 — 29 DEC 2026</text>
+<text x="56" y="413" font-family="ui-monospace, DejaVu Sans Mono, Consolas, monospace" font-size="12" font-weight="400" fill="#8498ae" >31 DEC 2025 — 30 DEC 2026</text>
 <path d="M389 378H744" stroke="#2b404e"/>
-<rect x="389.00" y="370.08" width="4.50" height="7.92" rx="1.5" fill="url(#stats-bars)"><title>2025-12-30 to 2026-01-05: 16 contributions</title></rect>
-<rect x="395.70" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-01-06 to 2026-01-12: 7 contributions</title></rect>
-<rect x="402.40" y="372.70" width="4.50" height="5.30" rx="1.5" fill="url(#stats-bars)"><title>2026-01-13 to 2026-01-19: 9 contributions</title></rect>
-<rect x="409.09" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-01-20 to 2026-01-26: 2 contributions</title></rect>
-<rect x="415.79" y="368.42" width="4.50" height="9.58" rx="1.5" fill="url(#stats-bars)"><title>2026-01-27 to 2026-02-02: 21 contributions</title></rect>
-<rect x="422.49" y="363.48" width="4.50" height="14.52" rx="1.5" fill="url(#stats-bars)"><title>2026-02-03 to 2026-02-09: 38 contributions</title></rect>
-<rect x="429.19" y="370.43" width="4.50" height="7.57" rx="1.5" fill="url(#stats-bars)"><title>2026-02-10 to 2026-02-16: 15 contributions</title></rect>
-<rect x="435.89" y="365.13" width="4.50" height="12.87" rx="1.5" fill="url(#stats-bars)"><title>2026-02-17 to 2026-02-23: 32 contributions</title></rect>
-<rect x="442.58" y="355.30" width="4.50" height="22.70" rx="1.5" fill="url(#stats-bars)"><title>2026-02-24 to 2026-03-02: 72 contributions</title></rect>
-<rect x="449.28" y="375.00" width="4.50" height="3.00" rx="1.5" fill="#253b48"><title>2026-03-03 to 2026-03-09: 0 contributions</title></rect>
-<rect x="455.98" y="367.79" width="4.50" height="10.21" rx="1.5" fill="url(#stats-bars)"><title>2026-03-10 to 2026-03-16: 23 contributions</title></rect>
-<rect x="462.68" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-03-17 to 2026-03-23: 2 contributions</title></rect>
-<rect x="469.38" y="375.00" width="4.50" height="3.00" rx="1.5" fill="#253b48"><title>2026-03-24 to 2026-03-30: 0 contributions</title></rect>
-<rect x="476.08" y="371.52" width="4.50" height="6.48" rx="1.5" fill="url(#stats-bars)"><title>2026-03-31 to 2026-04-06: 12 contributions</title></rect>
-<rect x="482.77" y="358.48" width="4.50" height="19.52" rx="1.5" fill="url(#stats-bars)"><title>2026-04-07 to 2026-04-13: 58 contributions</title></rect>
-<rect x="489.47" y="371.15" width="4.50" height="6.85" rx="1.5" fill="url(#stats-bars)"><title>2026-04-14 to 2026-04-20: 13 contributions</title></rect>
-<rect x="496.17" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-04-21 to 2026-04-27: 4 contributions</title></rect>
-<rect x="502.87" y="375.00" width="4.50" height="3.00" rx="1.5" fill="#253b48"><title>2026-04-28 to 2026-05-04: 0 contributions</title></rect>
-<rect x="509.57" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-05-05 to 2026-05-11: 8 contributions</title></rect>
-<rect x="516.26" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-05-12 to 2026-05-18: 7 contributions</title></rect>
-<rect x="522.96" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-05-19 to 2026-05-25: 6 contributions</title></rect>
-<rect x="529.66" y="359.44" width="4.50" height="18.56" rx="1.5" fill="url(#stats-bars)"><title>2026-05-26 to 2026-06-01: 54 contributions</title></rect>
-<rect x="536.36" y="334.55" width="4.50" height="43.45" rx="1.5" fill="url(#stats-bars)"><title>2026-06-02 to 2026-06-08: 182 contributions</title></rect>
-<rect x="543.06" y="349.63" width="4.50" height="28.37" rx="1.5" fill="url(#stats-bars)"><title>2026-06-09 to 2026-06-15: 99 contributions</title></rect>
-<rect x="549.75" y="357.32" width="4.50" height="20.68" rx="1.5" fill="url(#stats-bars)"><title>2026-06-16 to 2026-06-22: 63 contributions</title></rect>
-<rect x="556.45" y="337.43" width="4.50" height="40.57" rx="1.5" fill="url(#stats-bars)"><title>2026-06-23 to 2026-06-29: 165 contributions</title></rect>
-<rect x="563.15" y="323.58" width="4.50" height="54.42" rx="1.5" fill="url(#stats-bars)"><title>2026-06-30 to 2026-07-06: 251 contributions</title></rect>
-<rect x="569.85" y="353.99" width="4.50" height="24.01" rx="1.5" fill="url(#stats-bars)"><title>2026-07-07 to 2026-07-13: 78 contributions</title></rect>
-<rect x="576.55" y="346.30" width="4.50" height="31.70" rx="1.5" fill="url(#stats-bars)"><title>2026-07-14 to 2026-07-20: 116 contributions</title></rect>
-<rect x="583.25" y="351.87" width="4.50" height="26.13" rx="1.5" fill="url(#stats-bars)"><title>2026-07-21 to 2026-07-27: 88 contributions</title></rect>
-<rect x="589.94" y="347.65" width="4.50" height="30.35" rx="1.5" fill="url(#stats-bars)"><title>2026-07-28 to 2026-08-03: 109 contributions</title></rect>
-<rect x="596.64" y="325.26" width="4.50" height="52.74" rx="1.5" fill="url(#stats-bars)"><title>2026-08-04 to 2026-08-10: 240 contributions</title></rect>
-<rect x="603.34" y="341.48" width="4.50" height="36.52" rx="1.5" fill="url(#stats-bars)"><title>2026-08-11 to 2026-08-17: 142 contributions</title></rect>
-<rect x="610.04" y="342.38" width="4.50" height="35.62" rx="1.5" fill="url(#stats-bars)"><title>2026-08-18 to 2026-08-24: 137 contributions</title></rect>
-<rect x="616.74" y="341.48" width="4.50" height="36.52" rx="1.5" fill="url(#stats-bars)"><title>2026-08-25 to 2026-08-31: 142 contributions</title></rect>
-<rect x="623.43" y="341.84" width="4.50" height="36.16" rx="1.5" fill="url(#stats-bars)"><title>2026-09-01 to 2026-09-07: 140 contributions</title></rect>
-<rect x="630.13" y="341.48" width="4.50" height="36.52" rx="1.5" fill="url(#stats-bars)"><title>2026-09-08 to 2026-09-14: 142 contributions</title></rect>
-<rect x="636.83" y="341.30" width="4.50" height="36.70" rx="1.5" fill="url(#stats-bars)"><title>2026-09-15 to 2026-09-21: 143 contributions</title></rect>
-<rect x="643.53" y="349.43" width="4.50" height="28.57" rx="1.5" fill="url(#stats-bars)"><title>2026-09-22 to 2026-09-28: 100 contributions</title></rect>
-<rect x="650.23" y="350.64" width="4.50" height="27.36" rx="1.5" fill="url(#stats-bars)"><title>2026-09-29 to 2026-10-05: 94 contributions</title></rect>
-<rect x="656.92" y="338.99" width="4.50" height="39.01" rx="1.5" fill="url(#stats-bars)"><title>2026-10-06 to 2026-10-12: 156 contributions</title></rect>
-<rect x="663.62" y="344.04" width="4.50" height="33.96" rx="1.5" fill="url(#stats-bars)"><title>2026-10-13 to 2026-10-19: 128 contributions</title></rect>
-<rect x="670.32" y="346.68" width="4.50" height="31.32" rx="1.5" fill="url(#stats-bars)"><title>2026-10-20 to 2026-10-26: 114 contributions</title></rect>
-<rect x="677.02" y="341.66" width="4.50" height="36.34" rx="1.5" fill="url(#stats-bars)"><title>2026-10-27 to 2026-11-02: 141 contributions</title></rect>
-<rect x="683.72" y="350.23" width="4.50" height="27.77" rx="1.5" fill="url(#stats-bars)"><title>2026-11-03 to 2026-11-09: 96 contributions</title></rect>
-<rect x="690.42" y="346.11" width="4.50" height="31.89" rx="1.5" fill="url(#stats-bars)"><title>2026-11-10 to 2026-11-16: 117 contributions</title></rect>
-<rect x="697.11" y="319.11" width="4.50" height="58.89" rx="1.5" fill="url(#stats-bars)"><title>2026-11-17 to 2026-11-23: 281 contributions</title></rect>
-<rect x="703.81" y="284.00" width="4.50" height="94.00" rx="1.5" fill="url(#stats-bars)"><title>2026-11-24 to 2026-11-30: 548 contributions</title></rect>
-<rect x="710.51" y="316.49" width="4.50" height="61.51" rx="1.5" fill="url(#stats-bars)"><title>2026-12-01 to 2026-12-07: 299 contributions</title></rect>
-<rect x="717.21" y="341.30" width="4.50" height="36.70" rx="1.5" fill="url(#stats-bars)"><title>2026-12-08 to 2026-12-14: 143 contributions</title></rect>
-<rect x="723.91" y="301.41" width="4.50" height="76.59" rx="1.5" fill="url(#stats-bars)"><title>2026-12-15 to 2026-12-21: 409 contributions</title></rect>
-<rect x="730.60" y="310.15" width="4.50" height="67.85" rx="1.5" fill="url(#stats-bars)"><title>2026-12-22 to 2026-12-28: 344 contributions</title></rect>
-<rect x="737.30" y="362.95" width="4.50" height="15.05" rx="1.5" fill="url(#stats-bars)"><title>2026-12-29 to 2026-12-29: 40 contributions</title></rect>
+<rect x="389.00" y="369.37" width="4.50" height="8.63" rx="1.5" fill="url(#stats-bars)"><title>2025-12-31 to 2026-01-06: 19 contributions</title></rect>
+<rect x="395.70" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-01-07 to 2026-01-13: 1 contributions</title></rect>
+<rect x="402.40" y="372.89" width="4.50" height="5.11" rx="1.5" fill="url(#stats-bars)"><title>2026-01-14 to 2026-01-20: 9 contributions</title></rect>
+<rect x="409.09" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-01-21 to 2026-01-27: 2 contributions</title></rect>
+<rect x="415.79" y="364.50" width="4.50" height="13.50" rx="1.5" fill="url(#stats-bars)"><title>2026-01-28 to 2026-02-03: 36 contributions</title></rect>
+<rect x="422.49" y="368.14" width="4.50" height="9.86" rx="1.5" fill="url(#stats-bars)"><title>2026-02-04 to 2026-02-10: 23 contributions</title></rect>
+<rect x="429.19" y="368.74" width="4.50" height="9.26" rx="1.5" fill="url(#stats-bars)"><title>2026-02-11 to 2026-02-17: 21 contributions</title></rect>
+<rect x="435.89" y="361.49" width="4.50" height="16.51" rx="1.5" fill="url(#stats-bars)"><title>2026-02-18 to 2026-02-24: 48 contributions</title></rect>
+<rect x="442.58" y="361.01" width="4.50" height="16.99" rx="1.5" fill="url(#stats-bars)"><title>2026-02-25 to 2026-03-03: 50 contributions</title></rect>
+<rect x="449.28" y="375.00" width="4.50" height="3.00" rx="1.5" fill="#253b48"><title>2026-03-04 to 2026-03-10: 0 contributions</title></rect>
+<rect x="455.98" y="368.14" width="4.50" height="9.86" rx="1.5" fill="url(#stats-bars)"><title>2026-03-11 to 2026-03-17: 23 contributions</title></rect>
+<rect x="462.68" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-03-18 to 2026-03-24: 2 contributions</title></rect>
+<rect x="469.38" y="375.00" width="4.50" height="3.00" rx="1.5" fill="#253b48"><title>2026-03-25 to 2026-03-31: 0 contributions</title></rect>
+<rect x="476.08" y="366.96" width="4.50" height="11.04" rx="1.5" fill="url(#stats-bars)"><title>2026-04-01 to 2026-04-07: 27 contributions</title></rect>
+<rect x="482.77" y="362.72" width="4.50" height="15.28" rx="1.5" fill="url(#stats-bars)"><title>2026-04-08 to 2026-04-14: 43 contributions</title></rect>
+<rect x="489.47" y="371.38" width="4.50" height="6.62" rx="1.5" fill="url(#stats-bars)"><title>2026-04-15 to 2026-04-21: 13 contributions</title></rect>
+<rect x="496.17" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-04-22 to 2026-04-28: 4 contributions</title></rect>
+<rect x="502.87" y="375.00" width="4.50" height="3.00" rx="1.5" fill="#253b48"><title>2026-04-29 to 2026-05-05: 0 contributions</title></rect>
+<rect x="509.57" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-05-06 to 2026-05-12: 8 contributions</title></rect>
+<rect x="516.26" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-05-13 to 2026-05-19: 7 contributions</title></rect>
+<rect x="522.96" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-05-20 to 2026-05-26: 6 contributions</title></rect>
+<rect x="529.66" y="357.15" width="4.50" height="20.85" rx="1.5" fill="url(#stats-bars)"><title>2026-05-27 to 2026-06-02: 67 contributions</title></rect>
+<rect x="536.36" y="333.49" width="4.50" height="44.51" rx="1.5" fill="url(#stats-bars)"><title>2026-06-03 to 2026-06-09: 198 contributions</title></rect>
+<rect x="543.06" y="352.97" width="4.50" height="25.03" rx="1.5" fill="url(#stats-bars)"><title>2026-06-10 to 2026-06-16: 87 contributions</title></rect>
+<rect x="549.75" y="360.54" width="4.50" height="17.46" rx="1.5" fill="url(#stats-bars)"><title>2026-06-17 to 2026-06-23: 52 contributions</title></rect>
+<rect x="556.45" y="339.49" width="4.50" height="38.51" rx="1.5" fill="url(#stats-bars)"><title>2026-06-24 to 2026-06-30: 161 contributions</title></rect>
+<rect x="563.15" y="321.27" width="4.50" height="56.73" rx="1.5" fill="url(#stats-bars)"><title>2026-07-01 to 2026-07-07: 280 contributions</title></rect>
+<rect x="569.85" y="360.54" width="4.50" height="17.46" rx="1.5" fill="url(#stats-bars)"><title>2026-07-08 to 2026-07-14: 52 contributions</title></rect>
+<rect x="576.55" y="347.57" width="4.50" height="30.43" rx="1.5" fill="url(#stats-bars)"><title>2026-07-15 to 2026-07-21: 115 contributions</title></rect>
+<rect x="583.25" y="353.58" width="4.50" height="24.42" rx="1.5" fill="url(#stats-bars)"><title>2026-07-22 to 2026-07-28: 84 contributions</title></rect>
+<rect x="589.94" y="343.43" width="4.50" height="34.57" rx="1.5" fill="url(#stats-bars)"><title>2026-07-29 to 2026-08-04: 138 contributions</title></rect>
+<rect x="596.64" y="328.56" width="4.50" height="49.44" rx="1.5" fill="url(#stats-bars)"><title>2026-08-05 to 2026-08-11: 230 contributions</title></rect>
+<rect x="603.34" y="340.67" width="4.50" height="37.33" rx="1.5" fill="url(#stats-bars)"><title>2026-08-12 to 2026-08-18: 154 contributions</title></rect>
+<rect x="610.04" y="346.10" width="4.50" height="31.90" rx="1.5" fill="url(#stats-bars)"><title>2026-08-19 to 2026-08-25: 123 contributions</title></rect>
+<rect x="616.74" y="345.02" width="4.50" height="32.98" rx="1.5" fill="url(#stats-bars)"><title>2026-08-26 to 2026-09-01: 129 contributions</title></rect>
+<rect x="623.43" y="338.49" width="4.50" height="39.51" rx="1.5" fill="url(#stats-bars)"><title>2026-09-02 to 2026-09-08: 167 contributions</title></rect>
+<rect x="630.13" y="347.20" width="4.50" height="30.80" rx="1.5" fill="url(#stats-bars)"><title>2026-09-09 to 2026-09-15: 117 contributions</title></rect>
+<rect x="636.83" y="339.49" width="4.50" height="38.51" rx="1.5" fill="url(#stats-bars)"><title>2026-09-16 to 2026-09-22: 161 contributions</title></rect>
+<rect x="643.53" y="354.81" width="4.50" height="23.19" rx="1.5" fill="url(#stats-bars)"><title>2026-09-23 to 2026-09-29: 78 contributions</title></rect>
+<rect x="650.23" y="347.75" width="4.50" height="30.25" rx="1.5" fill="url(#stats-bars)"><title>2026-09-30 to 2026-10-06: 114 contributions</title></rect>
+<rect x="656.92" y="340.33" width="4.50" height="37.67" rx="1.5" fill="url(#stats-bars)"><title>2026-10-07 to 2026-10-13: 156 contributions</title></rect>
+<rect x="663.62" y="345.74" width="4.50" height="32.26" rx="1.5" fill="url(#stats-bars)"><title>2026-10-14 to 2026-10-20: 125 contributions</title></rect>
+<rect x="670.32" y="346.65" width="4.50" height="31.35" rx="1.5" fill="url(#stats-bars)"><title>2026-10-21 to 2026-10-27: 120 contributions</title></rect>
+<rect x="677.02" y="345.20" width="4.50" height="32.80" rx="1.5" fill="url(#stats-bars)"><title>2026-10-28 to 2026-11-03: 128 contributions</title></rect>
+<rect x="683.72" y="352.77" width="4.50" height="25.23" rx="1.5" fill="url(#stats-bars)"><title>2026-11-04 to 2026-11-10: 88 contributions</title></rect>
+<rect x="690.42" y="342.21" width="4.50" height="35.79" rx="1.5" fill="url(#stats-bars)"><title>2026-11-11 to 2026-11-17: 145 contributions</title></rect>
+<rect x="697.11" y="323.12" width="4.50" height="54.88" rx="1.5" fill="url(#stats-bars)"><title>2026-11-18 to 2026-11-24: 267 contributions</title></rect>
+<rect x="703.81" y="284.00" width="4.50" height="94.00" rx="1.5" fill="url(#stats-bars)"><title>2026-11-25 to 2026-12-01: 576 contributions</title></rect>
+<rect x="710.51" y="325.15" width="4.50" height="52.85" rx="1.5" fill="url(#stats-bars)"><title>2026-12-02 to 2026-12-08: 253 contributions</title></rect>
+<rect x="717.21" y="332.39" width="4.50" height="45.61" rx="1.5" fill="url(#stats-bars)"><title>2026-12-09 to 2026-12-15: 205 contributions</title></rect>
+<rect x="723.91" y="304.29" width="4.50" height="73.71" rx="1.5" fill="url(#stats-bars)"><title>2026-12-16 to 2026-12-22: 407 contributions</title></rect>
+<rect x="730.60" y="313.41" width="4.50" height="64.59" rx="1.5" fill="url(#stats-bars)"><title>2026-12-23 to 2026-12-29: 337 contributions</title></rect>
+<rect x="737.30" y="373.00" width="4.50" height="5.00" rx="1.5" fill="url(#stats-bars)"><title>2026-12-30 to 2026-12-30: 1 contributions</title></rect>
 <text x="389" y="405" font-family="ui-monospace, DejaVu Sans Mono, Consolas, monospace" font-size="12" font-weight="400" fill="#8098a8" >DEC &#x27;25</text>
 <text x="744" y="405" font-family="ui-monospace, DejaVu Sans Mono, Consolas, monospace" font-size="12" font-weight="400" fill="#8098a8" text-anchor="end">DEC &#x27;26</text>
 <rect x="32" y="460" width="358" height="114" rx="16" fill="#111b28" stroke="#273447"/>
